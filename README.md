@@ -1,0 +1,2 @@
+# Sistema-Web-para-la-Reducci-n-de-P-rdidas-de-Mercanc-a-y-Automatizaci-n-de-Peque-os-Comercios
+Problema real a resolver: En muchos pequeños comercios y microempresas locales, el control de mercancía y el registro de ventas se realizan de forma manual o mediante hojas de cálculo descentralizadas. Esto provoca descuadres de caja, falta de visibilidad del stock real, pérdida de productos por falta de rotación, errores humanos 
